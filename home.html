@@ -1,0 +1,586 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Banking Website</title>
+    <link rel="stylesheet" href="/style/index.css" />
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.3/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-rbsA2VBKQhggwzxH7pPCaAqO46MgnOM80zW1RWuH61DGLwZJEdK2Kadq2F9CUG65"
+      crossorigin="anonymous"
+    />
+     <script src="https://code.iconify.design/iconify-icon/3.0.0/iconify-icon.min.js"></script>
+  </head>
+  <body>
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg bg-gray border-gray mt-4 px-4 py-4 rounded-pill container font-Lexend fs-6 ">
+      <div class="container-fluid  d-flex justify-content-between align-items-center">
+        <a href="/home.html">
+          <img src="/Assets/home/banking-logo.svg" alt="banking-logo" />
+        </a>
+       <button
+          class="navbar-toggler border-0  d-lg-none"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#mobileDropdown"
+          aria-controls="mobileDropdown"
+          aria-expanded="false"
+          aria-label="Toggle navigation"
+          >
+         <img src="/Assets/home/Vector (Stroke).svg" alt="Menu" style="width: 28px; height: 28px;">
+       </button>
+        <div class="d-none d-lg-flex align-items-center gap-3 ">
+         <ul class="d-flex align-items-center  gap-3 mb-0">
+           <li class="list-unstyled">
+             <a href="/home.html" class="text-white text-decoration-none active">Home</a>
+           </li>
+           <li class="list-unstyled">
+             <a href="/html/Careers.html" class="text-white text-decoration-none ">Careers</a>
+           </li>
+           <li class="list-unstyled">
+             <a href="/html/about.html" class="text-white text-decoration-none">About</a>
+           </li>
+           <li class="list-unstyled">
+            <a href="/html/Security.html" class="text-white text-decoration-none">Security</a>
+           </li>
+          </ul>
+
+         
+       </div>
+       <div class="nav-btn d-flex gap-3 d-none d-lg-flex">
+           <button class="signUp-btn border-0 bg-transparent rounded-pill px-3 py-2 text-white">Sign Up</button>
+           <button class="border-0 bg-transparent rounded-pill px-3 py-2 active text-white">Login</button>
+         </div>
+     </div>
+    </nav>
+
+
+   <div class="collapse bg-gray border-gray rounded-4 py-4 px-4 mt-2 container text-center font-Lexend fs-6" id="mobileDropdown">
+     <ul class="list-unstyled mb-3 mobile-nav">
+       <li><a href="/home.html" class="text-white text-decoration-none d-block py-2 active">Home</a></li>
+       <li><a href="/html/Careers.html" class="text-white text-decoration-none d-block py-2">Careers</a></li>
+       <li><a href="/html/about.html" class="text-white text-decoration-none d-block py-2">About</a></li>
+       <li><a href="/html/Security.html" class="text-white text-decoration-none d-block py-2">Security</a></li>
+      </ul>
+      <div class="d-flex justify-content-center gap-3">
+        <button class="signUp-btn border-0 bg-transparent rounded-pill px-3 py-2 text-white">Sign Up</button>
+        <button class="border-0 bg-transparent rounded-pill px-3 py-2 active text-white">Login</button>
+      </div>
+    </div>
+    <!-- Hero-section -->
+    <div class="container mt-5">
+      <div class="row">
+        <div class="col-lg-6 col-md-12 col-sm-12">
+
+          <div class="Welcome-text">
+            <div class="d-flex align-items-center mb-3 fs-18 fw-lighter ">
+            <span
+              class="text-white px-3 py-2 bg-dark-gray"
+              style="border-radius: 61px"
+            >
+              <img class="pe-1" src="./Assets/home/Subtract.svg" /> No LLC
+              Required, No Credit Check.</span
+            >
+           </div>
+           <h1 class="text-white mb-3 welcome-heading">
+              Welcome to YourBank Empowering Your
+            <span class="accent-color"> Financial Journey</span>
+           </h1>
+           <p class="para-color ">
+              At YourBank, our mission is to provide comprehensive banking
+              solutions that empower individuals and businesses to achieve their
+              financial goals. We are committed to delivering personalized and
+              innovative services that prioritize our customers' needs.
+           </p>
+           <button
+            class="primary-btn mt-3 border-0 rounded-pill px-3 py-3 font-Lexend fs-6 mb-3"
+           >
+            Open Account
+           </button>
+          </div>
+        </div>
+        <div class="col-lg-6 col-md-12 col-sm-12">
+          <div class="position-relative  transcation-card">
+            <div class="parent-card ">
+              <div
+                class=" position-relative py-4 px-3 gradient-border"
+              >
+                
+                  <p class="fs-4 text-white">Your Transactions</p>
+                  <div class="position-relative d-flex flex-coloumn align-items-center justify-content-center">
+                    <div class=" position-absolute top-0 z-5 ">
+                           <div class="card-content d-flex align-items-center p-2 justify-content-between w-375">
+                             <div class="d-flex align-items-center gap-2">
+                               <img src="/Assets/home/Sub Container.svg" alt="/" />
+                               <div class="text-white">
+                                 <h4 class="fs-6 fw-lighter font-Lexend mb-0">Transaction</h4>
+                                 <h3 class="fs-6 fw-normal font-Lexend mb-0">Joel Kenley</h3>
+                                </div>
+                               </div>
+                             <span class="text-white fs-20 fw-medium">-$68.00</span>
+                            </div>
+                    </div>
+                    <div class=" position-absolute opacity-50 z-4 " style="top:43px;">
+                           <div class="card-content d-flex align-items-center p-2 justify-content-between w-355">
+                             <div class="d-flex align-items-center gap-2">
+                               <img src="/Assets/home/Sub Container.svg" alt="/" />
+                               <div class="text-white">
+                                 <h4 class="fs-6 fw-lighter font-Lexend mb-0">Transaction</h4>
+                                 <h3 class="fs-6 fw-normal font-Lexend mb-0">Mark Smith</h3>
+                                </div>
+                               </div>
+                             <span class="text-white fs-20 fw-medium">-$68.00</span>
+                            </div>
+                    </div>
+                    <div class=" position-absolute opacity-20 z-3"style="top:85px;">
+                           <div class="card-content d-flex align-items-center p-2 justify-content-between w-335">
+                             <div class="d-flex align-items-center gap-2">
+                               <img src="/Assets/home/Sub Container.svg" alt="/" />
+                               <div class="text-white">
+                                 <h4 class="fs-6 fw-lighter font-Lexend mb-0">Transaction</h4>
+                                 <h3 class="fs-6 fw-normal font-Lexend mb-0">Lenen Roy</h3>
+                                </div>
+                               </div>
+                             <span class="text-white fs-20 fw-medium">-$68.00</span>
+                            </div>
+                    </div>
+                     
+                     
+                      
+                  </div>
+                
+                <div class=" fw-medium text-white " style="margin-top:170px;">
+                  <h2 class="fs-4">Money Exchange</h2>
+                  <table>
+                    <tr >
+                      <td class="w-187 table-data px-2 py-2">
+                        <div>
+                          <img src="./Assets/home/Image.svg" />
+                          <span>INR</span>
+                        </div>
+                        <span class="para-color">Indian Rupees</span>
+                      </td>
+                      <td class="w-187 table-data  px-2 py-2">
+                        <div>
+                          <img src="./Assets/home/Image (1).svg" />
+                          <span>USD</span>
+                        </div>
+                        <span class="para-color">United States Dollar</span>
+                      </td>
+                    </tr>
+                    <tr >
+                      <td class="w-187 table-data  px-2 py-2">
+                        <h3>50000</h3>
+                      </td>
+                      <td class="w-187 table-data  px-2 py-2">
+                        <h3>1200</h3>
+                      </td>
+                    </tr>
+                  </table>
+                </div>
+                <button class=" Exchange-btn w-375 px-3 py-2 mt-4">Exchange</button>
+              </div>
+
+            </div>
+
+            <img
+              class="arrow-img position-absolute  w-75 top-0"
+              src="/Assets/home/arrows..svg "
+              alt="arrows"
+            />
+          </div>
+        </div>
+      </div>
+    </div>
+    <!-- Products-Section -->
+    <section class="product-section mt-5">
+      <div class="container">
+          <div class="product-text">
+               <h1 class="text-white ">Our <span class="accent-color">Products</span></h1>
+               <div class="product-flex d-flex">
+                    <div class=" mt-3">
+                        <p class="text-color me-5">Discover a range of comprehensive and customizable banking products at YourBank, designed to suit your unique financial needs and aspirations</p>
+                    </div>
+                    <div class="product-btn">
+                       <div class="buttons d-flex gap-3  bg-gray py-2 px-2 border-gray rounded-pill" style="white-space: nowrap;">
+                            <button class="primary-btn border-0 rounded-pill  p-3 font-Lexend fs-6" >For Individuals</button>
+                             <button class="border-0 bg-transparent text-white p-3  font-Lexend fs-6">For Businesses</button>
+                       </div>
+                    </div>
+                   
+
+                </div>
+          </div>
+          <div class="row mt-5 align-items-center justify-content-center">
+            <div class="col-lg-4">
+                  <div class=" d-flex flex-column align-items-center gap-3 px-3 mb-3">
+                     <div class="img-wrapper d-flex align-items-center justify-content-center mx-auto">
+                        <img src="/Assets/home/Icon (2).svg" style="height: 25px; width: 25px;">
+                     </div>
+                     <h5 class="text-white font-Lexend fw-normal">Checking Accounts</h5>
+                     <p class="text-color text-center"> Enjoy easy and convenient access to your funds with our range of checking account options. Benefit from features such as online and mobile banking, debit cards, and free ATM access. </p>
+                  </div>
+            </div>
+            <div class="col-lg-4">
+                  <div class="product-card d-flex flex-column align-items-center gap-3 px-3">
+                     <div class="img-wrapper d-flex align-items-center justify-content-center mx-auto">
+                        <img src="/Assets/home/Icon (3).svg"style="height: 25px; width: 25px;">
+                     </div>
+                     <h5 class="text-white font-Lexend fw-normal">Savings Accounts</h5>
+                     <p class="text-color text-center">Build your savings with our competitive interest rates and flexible savings account options. Whether you're saving for a specific goal or want to grow your wealth over time, we have the right account for you. </p>
+                  </div>
+            </div>
+           
+            <div class="col-lg-4">
+                  <div class="loan-card d-flex flex-column align-items-center gap-3 px-3">
+                     <div class="img-wrapper d-flex align-items-center justify-content-center mx-auto">
+                        <img src="/Assets/home/Icon (4).svg "style="height: 25px; width: 25px;">
+                     </div>
+                     <h5 class="text-white font-Lexend fw-normal">Loans and Mortgages</h5>
+                     <p class="text-color text-center"> Enjoy easy and convenient access to your funds with our range of checking account options. Benefit from features such as online and mobile banking, debit cards, and free ATM access. </p>
+                  </div>
+            </div>
+
+          </div>
+            
+            
+      </div>
+      
+
+    </section>
+    <!-- Use-case-section -->
+    <section class="useCase-section mt-5">
+       <div class="container">
+           <div>
+              <div class="useCase-text pb-4">
+                <h1 class="accent-color pb-1">Use Cases</h1>
+                <p class="text-color">At YourBank, we cater to the diverse needs of individuals and businesses alike, offering a wide range of financial solutions</p>
+              </div>
+              <div class="row">
+                  <div class="col-lg-6">
+                       <div class="useCase-parent bg-gray p-5 mb-5 rounded-4 position-relative">
+                          <div class="row g-3">
+                          
+                          <div class="col-6">
+                            <div class="use-card text-center p-4 h-100 border-gray rounded-4 bg-gray10">
+                             <div class="img-wrapper d-flex align-items-center justify-content-center mx-auto mb-3">
+                               <div class="img-circle">
+                                   <img src="/Assets/home/finance.svg">
+                               </div>
+                                
+                              </div>
+                             <h6 class="text-white">Managing Personal Finances</h6>
+                            </div>
+                          </div>
+                          <div class="col-6">
+                            <div class="use-card text-center p-4 h-100 border-gray rounded-4 bg-gray10">
+                              <div class="img-wrapper d-flex align-items-center justify-content-center mx-auto mb-3">
+                                <img src="/Assets/home/future.svg">
+                              </div>
+                             
+                            <h6 class="text-white">Saving for the Future</h6>
+                            </div>
+                          </div>
+                          <div class="col-6">
+                            <div class="use-card text-center p-4 h-100 border-gray rounded-4 bg-gray10">
+                             <div class="img-wrapper d-flex align-items-center justify-content-center mx-auto mb-3">
+                                <img src="/Assets/home/home.svg">
+                              </div>
+                             <h6 class="text-white">Homeownership</h6>
+                            </div>
+                          </div>
+                          <div class="col-6">
+                            <div class="use-card text-center p-4 h-100 border-gray rounded-4 bg-gray10">
+                             <div class="img-wrapper d-flex align-items-center justify-content-center mx-auto mb-3">
+                                <img src="/Assets/home/education.svg">
+                              </div>
+                             <h6 class="text-white">Education Funding</h6>
+                            </div>
+                          </div>
+                          
+                         
+                          </div>
+                        </div>
+                  </div>
+                  <div class="col-lg-6">
+                      <div class="pb-4 mt-4">
+                         <h4 class=" text-white font-Lexend fw-medium">For Individuals</h4>
+                         <p class="text-color">For individuals, our mortgage services pave the way to homeownership, and our flexible personal loans provide vital support during various life milestones. We also prioritize retirement planning, ensuring a financially secure future for our customers</p>
+                      </div>
+                      <div class="row">
+                        <div class="col-md-4">
+                          <div class="px-2">
+                              <h1 class="accent-color">78%</h1>
+                              <p class="text-color">Secure Retirement Planning</p>
+                          </div>
+                              
+                        </div>
+                         <div class="col-md-4">
+                          <div class="px-2">
+                              <h1 class="accent-color">63%</h1>
+                              <p class="text-color">Manageable Debt Consolidation</p>
+                          </div>
+                             
+                        </div>
+                         <div class="col-md-4">
+                          <div class="px-2"> 
+                              <h1 class="accent-color">91%</h1>
+                              <p class="text-color">Reducing financial burdens</p>
+                            </div>     
+                        </div>
+
+                      </div>
+                  
+                      <button class="sec-btn bg-gray py-3 px-3 border-gray rounded-pill text-white text-center font-Lexend fw-normal fs-6 mt-4">Learn More</button>
+                      
+                  </div>
+              </div>
+              <div class="row">
+                  <div class="col-lg-6">
+                      <div class="pb-4 mt-5">
+                         <h4 class=" text-white font-Lexend fw-medium">For Business</h4>
+                         <p class="text-color "> For businesses, we empower growth with working capital solutions that optimize cash flow, and our tailored financing options fuel business expansion. Whatever your financial aspirations, YourBank is committed to providing the right tools and support to achieve them</p>
+                       </div>
+                      <div class="row">
+                        <div class="col-md-4">
+                          <div class="px-3">
+                              <h1 class="accent-color">65%</h1>
+                              <p class="text-color">Cash Flow Management</p>
+                          </div>
+                              
+                        </div>
+                         <div class="col-md-4">
+                          <div class="px-3">
+                              <h1 class="accent-color">70%</h1>
+                              <p class="text-color">Drive Business Expansion</p>
+                          </div>
+                             
+                        </div>
+                         <div class="col-md-4">
+                           <div class="px-3"> 
+                              <h1 class="accent-color">45%</h1>
+                              <p class="text-color">Streamline payroll processing</p>
+                            </div>     
+                          </div>
+
+                      </div>
+                      <button class="sec-btn bg-gray py-3 px-3 border-gray rounded-pill text-white text-center font-Lexend fw-normal fs-6 mt-4">Learn More</button>
+                  </div>
+                  <div class="col-lg-6">
+                     <div class=" business-card bg-gray p-5  rounded-4 position-relative">
+                        <div class="row g-3">
+                          
+                          <div class="col-6">
+                            <div class="use-card text-center p-4 h-100 border-gray rounded-4 bg-gray10">
+                             <div class="img-wrapper d-flex align-items-center justify-content-center mx-auto mb-3">
+                               <div class="img-circle">
+                                   <img src="/Assets/home/startup.svg">
+                               </div>
+                                
+                              </div>
+                              <h6 class="text-white">Startups and Entrepreneurs</h6>
+                            </div>
+                          </div>
+                          <div class="col-6">
+                            <div class="use-card text-center p-4 h-100 border-gray rounded-4 bg-gray10">
+                              <div class="img-wrapper d-flex align-items-center justify-content-center mx-auto mb-3">
+                                <img src="/Assets/home/Icon (4).svg">
+                              </div>
+                             
+                            <h6 class="text-white">Cash Flow Management</h6>
+                            </div>
+                          </div>
+                          <div class="col-6">
+                            <div class="use-card text-center p-4 h-100 border-gray rounded-4 bg-gray10">
+                             <div class="img-wrapper d-flex align-items-center justify-content-center mx-auto mb-3">
+                                <img src="/Assets/home/business.svg">
+                              </div>
+                             <h6 class="text-white">Business Expansion</h6>
+                            </div>
+                          </div>
+                          <div class="col-6">
+                            <div class="use-card  text-center p-4 h-100 border-gray rounded-4 bg-gray10">
+                             <div class="img-wrapper d-flex align-items-center justify-content-center mx-auto mb-3">
+                                <img src="/Assets/home/payment.svg">
+                              </div>
+                             <h6 class="text-white">Payment Solutions</h6>
+                            </div>
+                          </div>
+                          
+                         
+                        </div>
+                      </div>
+                  </div>
+              </div>
+           </div>
+       </div>
+    </section>
+    <!-- Features-section -->
+    <section class="mt-5">
+       <div class="container">
+         <div class="text-wrapper mb-5 mt-2">
+              <h1 class="text-white">Our <span class="accent-color">Features</span></h1>
+              <p class="text-color">Experience a host of powerful features at YourBank, including seamless online banking, secure transactions, and personalized financial insights, all designed to enhance your banking experience</p>
+         </div>
+         <div class="row">
+             <div class="col-lg-3 mb-4">
+                <div class="side-bar d-flex flex-column gap-3 bg-gray p-4  rounded-4">
+                    <a href="#" class="active text-decoration-none text-white bg-gray p-3 border-gray rounded-pill text-center">Online Banking</a>
+                    <a href="#" class="text-decoration-none text-white bg-gray p-3 border-gray rounded-pill text-center">Financial Tools</a>
+                    <a href="#" class="text-decoration-none text-white bg-gray p-3  border-gray rounded-pill text-center">Customer Support</a>
+                </div>
+
+              </div>
+              <div class="col-lg-9">
+                  <div class="row g-3">
+                      <div class="col-md-6">
+                         <div class=" bg-gray p-4  rounded-3 border-gray h-100">
+                             <div class="d-flex justify-content-between mb-3">
+                                <h5 class="text-white">24/7 Account Access</h5>
+                              <iconify-icon icon="uit:arrow-up-right" width="24" height="24" style="color:#CAFF33;"></iconify-icon>
+                            </div>
+                            <p class="text-color">Enjoy the convenience of accessing your accounts anytime, anywhere through our secure online banking platform. Check balances, transfer funds, and pay bills with ease.</p>
+                         </div>
+                           
+                      </div>
+                      <div class="col-md-6">
+                         <div class=" bg-gray p-4  rounded-3 border-gray h-100">
+                             <div class="d-flex justify-content-between mb-3">
+                                <h5 class="text-white">Mobile Banking App</h5>
+                              <iconify-icon icon="uit:arrow-up-right" width="24" height="24" style="color:#CAFF33;"></iconify-icon>
+                            </div>
+                            <p class="text-color">Stay connected to your finances on the go with our user-friendly mobile banking app. Easily manage your accounts, deposit checks, and make payments from your smartphone or tablet.</p>
+                         </div>
+                           
+                      </div>
+                      <div class="col-md-6">
+                         <div class=" bg-gray p-4  rounded-3 border-gray h-100">
+                             <div class="d-flex justify-content-between mb-3">
+                                <h5 class="text-white">Secure Transactions</h5>
+                              <iconify-icon icon="uit:arrow-up-right" width="24" height="24" style="color:#CAFF33;"></iconify-icon>
+                            </div>
+                            <p class="text-color">Rest assured knowing that your transactions are protected by industry-leading security measures. We employ encryption and multi-factor authentication to safeguard your financial information.</p>
+                         </div>
+                           
+                      </div>
+                      <div class="col-md-6">
+                         <div class=" bg-gray p-4  rounded-3 border-gray h-100">
+                             <div class="d-flex justify-content-between mb-3">
+                                <h5 class="text-white">Bill Pay and Transfers</h5>
+                                <iconify-icon icon="uit:arrow-up-right" width="24" height="24" style="color:#CAFF33;"></iconify-icon>
+                            </div>
+                            <p class="text-color">Save time and avoid late fees with our convenient bill pay service. Set up recurring payments or make one-time transfers between your accounts with just a few clicks.</p>
+                         </div>
+                           
+                      </div>
+                      
+                  </div>
+
+              </div>
+         </div>
+       </div>
+    </section>
+    <!-- Frequently-asked-questions-section -->
+    <section class="Questions mt-5">
+       <div class="container">
+        <div class="Question-text mb-5">
+            <h1 class="text-white"><span class="accent-color">Frequently</span> Asked Questions</h1>
+            <p class="text-color">Still you have any questions? Contact our Team via support@yourbank.com</p>
+        </div>
+        <div class="row g-3">
+          <div class="col-md-6">
+              <div class="question-card border-gray rounded-3 p-5 h-100">
+                <h6 class=" question-heading text-white  pb-3 mb-3">How do I open an account with YourBank?</h6>
+                <p class="text-color">Opening an account with YourBank is easy. Simply visit our website and click on the "Open an Account" button. Follow the prompts, provide the required information, and complete the application process. If you have any questions or need assistance, our customer support team is available to help.</p>
+              </div>
+          </div>
+          <div class="col-md-6">
+              <div class="question-card border-gray rounded-3 p-5 h-100">
+                <h6 class="question-heading text-white pb-3 mb-3">What documents do I need to provide to apply for a loan?</h6>
+                <p class="text-color">The documents required for a loan application may vary depending on the type of loan you are applying for. Generally, you will need to provide identification documents (such as a passport or driver's license), proof of income (such as pay stubs or tax returns), and information about the collateral (if applicable). Our loan officers will guide you through the specific requirements during the application process.</p>
+              </div>
+          </div>
+          <div class="col-md-6">
+              <div class="question-card border-gray rounded-3 p-5 h-100">
+                <h6 class=" question-heading text-white  pb-3 mb-3">How can i access my accounts online.</h6>
+                <p class="text-color">Accessing your accounts online is simple and secure. Visit our website and click on the "Login" button. Enter your username and password to access your accounts. If you haven't registered for online banking, click on the "Enroll Now" button and follow the registration process. If you need assistance, our customer support team is available to guide you.</p>
+              </div>
+          </div>
+          <div class="col-md-6">
+              <div class="question-card border-gray rounded-3 p-5 h-100">
+                <h6 class="question-heading text-white  pb-3 mb-3">Are my transactions and personal information secure.</h6>
+                <p class="text-color">At YourBank, we prioritize the security of your transactions and personal information. We employ industry-leading encryption and multi-factor authentication to ensure that your data is protected. Additionally, we regularly update our security measures to stay ahead of emerging threats. You can bank with confidence knowing that we have robust security systems in place.</p>
+              </div>
+          </div>
+  
+        </div>
+        <div class="d-flex justify-content-center align-items-center" >
+           <button class="sec-btn bg-gray p-3 border-gray rounded-pill text-white text-center font-Lexend fw-normal fs-6 mt-4">Load All FAQ's</button>
+        </div>
+       
+
+       </div>
+    </section>
+    <section class="mt-5">
+        <div class="container">
+          <div class="start-journey d-flex  gap-3 bg-gray p-5  rounded-3 border-gray align-items-center justify-content-center position-relative">
+              <div>
+                <h2 class="text-white mb-4">Start your financial journey with <span class="accent-color">YourBank today!</span></h2>
+                <p class="text-color">Ready to take control of your finances? Join YourBank now, and let us help you achieve your financial goals with our tailored solutions and exceptional customer service</p>
+              </div>
+            
+              <button class="primary-btn mt-3 border-0 rounded-pill p-3  font-Lexend "style="white-space: nowrap;" > Open Account </button>
+            
+             
+             
+          </div>
+            
+        </div>
+    </section>
+  <!----footer---->
+    <footer class="footer bg-gray text-white mt-5 pb-4 pt-5">
+      <div class="container text-center">
+         <div class="mb-4">
+            <a href="/home.html">
+               <img src="/Assets/home/banking-logo.svg" alt="banking-logo" style="height:30px;"/>
+             </a>
+         </div>
+         <ul class="nav justify-content-center mb-4">
+            <li class="nav-item"><a href="/home.html" class="nav-link px-3 para-color">Home</a></li>
+            <li class="nav-item"><a href="/html/Careers.html" class="nav-link px-3 para-color">Careers</a></li>
+            <li class="nav-item"><a href="/html/About.html" class="nav-link px-3 para-color">About</a></li>
+            <li class="nav-item"><a href="/html/Security.html" class="nav-link px-3 para-color">Security</a></li>
+         </ul>
+
+   
+        <div class="contact d-flex flex-column flex-md-row justify-content-center align-items-center gap-3  py-4 mb-4">
+           <span class="d-flex align-items-center gap-1"><iconify-icon icon="flowbite:envelope-solid" width="24" height="24" style="color: #CAFF33;" ></iconify-icon> hello@skillbridge.com</span>
+           <span class="d-flex align-items-center gap-1"><iconify-icon icon="mdi:telephone" width="24" height="24" style="color:#CAFF33;"></iconify-icon> +91 91813 23 2309</span>
+           <span class="d-flex align-items-center gap-1"><iconify-icon icon="bi:geo-alt-fill" width="16" height="16" style="color:#CAFF33;"></iconify-icon>Somewhere in the World</span>
+        </div>
+
+       <div class="social-policy d-flex flex-column flex-md-row justify-content-between align-items-center bg-gray10  p-3 border-gray rounded-pill text-center">
+          <div class="social-icons">
+            <a href="#" class="btn-social  me-2"><iconify-icon icon="prime:facebook" width="24" height="24" ></iconify-icon></a>
+            <a href="#" class="btn-social me-2"><iconify-icon icon="mdi:twitter" width="24" height="24"></iconify-icon></a>
+            <a href="#" class="btn-social"><iconify-icon icon="mdi:linkedin" width="24" height="24"></iconify-icon></a>
+         </div>
+         
+         <p class="mb-2 mb-md-0 text-color">YourBanK All Rights Reserved</p>
+         <div class="policy-terms">
+            <a href="#" class="text-color text-decoration-none me-2">Privacy Policy</a>
+            <a href="#" class="terms-service text-color text-decoration-none  ps-2">Terms of Service</a>
+          </div>
+       </div>
+       
+      </div>
+    </footer>
+    <script
+      src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.3/dist/js/bootstrap.bundle.min.js"
+      integrity="sha384-kenU1KFdBIe4zVF0s0G1M5b4hcpxyD9F7jL+jjXkk+Q2h455rYXK/7HAuoJl+0I4"
+      crossorigin="anonymous"
+    ></script>
+  </body>
+</html>

@@ -1,0 +1,508 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Lexend:wght@100..900&display=swap');
+body{
+    background-color: #191919 !important;
+    font-family: var(--font-Lexend) !important;
+}
+:root{
+    --dark-gray:#262626;
+    --font-Lexend: "Lexend", sans-serif;
+    --accent-color: #CAFF33;
+    --text-color:#B3B3B3;
+    --para-color:#E4E4E7;
+    --gray-text:#F7F7F8;
+    --bg-gray:#1C1C1C;
+    --bg-gray10:#1A1A1A;
+    --text-light:#4C4C4D;
+}
+h1{
+    font:500 35px var(--font-Lexend) !important;
+}
+p{
+    font:300 14px var(--font-Lexend);
+    
+}
+.span-text{
+    font: 300 14px var(--font-Lexend);
+}
+.bg-dark-gray{
+     background-color:var(--dark-gray);
+}
+.bg-gray{
+    background-color: #1C1C1C;
+}
+.bg-gray10{
+    background-color: #1A1A1A;
+}
+.accent-color{
+     color:#CAFF33;
+}
+.text-color{
+    color:var(--text-color);
+}
+.text-light{
+    color:var(--text-light);
+}
+.para-color{
+    color:var(--para-color) !important;
+}
+.gray-text{
+    color:var(--gray-text);
+}
+
+.font-Lexend{
+    font-family: var(--font-Lexend);
+}
+.fs-20{
+    font-size: 20px;
+}
+.fs-50{
+    font-size: 50px !important;
+}
+
+.w-375{
+    width:375px;
+
+}
+.w-355{
+    width:355px;
+}
+.w-335{
+    width:335px;
+}
+.w-187{
+    width: 187px;
+}
+.opacity-50{
+    opacity:50%;
+
+}
+.opacity-20{
+    opacity:20%;
+
+}
+.border-gray{
+    border:1px solid var(--dark-gray);
+    
+} 
+.navbar-toggler {
+ 
+  background-color: var(--accent-color) !important;
+  padding: 6px 14px !important;
+  border-radius: 82px !important;
+}
+.navbar-toggler:focus {
+    box-shadow: none !important;
+}
+.nav-btn button.active,
+.nav-btn button:hover{
+    background-color: var(--accent-color) !important;
+    color:var(--bg-gray) !important;
+   
+}
+nav li a.active, 
+nav li a:hover{
+    background-color: var(--dark-gray);
+    border-radius: 82px;
+    padding:12px 24px !important;  
+}
+.mobile-nav a.active,
+.mobile-nav a:hover{
+    background-color: var(--dark-gray);
+    border-radius: 82px;
+    padding:12px 24px !important;  
+}
+.primary-btn{
+    background-color: var(--accent-color) !important;
+}
+.sec-btn:hover{
+  background-color: var(--accent-color);
+  color:var(--bg-gray) !important;
+}
+.transcation-card{
+  margin-left: 50px;
+}
+.gradient-border{
+    width:400px;
+    height:500px;
+    background: #1a1a1a;
+    position: relative;
+    border-radius: 10px;
+    box-sizing: border-box;   
+} 
+.gradient-border::before{
+    content:"";
+    position: absolute;
+    top:-0.87px;
+    left:-0.87px;
+    right:-0.87px;
+    bottom:-0.87px;
+    border-radius: 10.87px;
+    background:linear-gradient(214.24deg, rgba(202, 255, 51, 0.2) 0%, rgba(202, 255, 51, 0) 11.24%),
+        linear-gradient(214.24deg, rgba(202, 255, 51, 0) 91.73%, rgba(202, 255, 51, 0.2) 99.95%),
+         linear-gradient(0deg, #262626, #262626 );
+          background-size: cover;     
+          background-position: center; 
+        background-repeat: no-repeat;    
+    z-index: -1;
+}  
+.card-content{
+    border: 1px solid var(--dark-gray);
+    margin:6px;
+    border-radius: 10px;
+}
+.arrow-img{
+    z-index:-1;
+    right:-60px;
+}
+table{
+    border: 1px solid var(--dark-gray);
+}
+.table-data{
+     border: 1px solid var(--dark-gray);
+}
+.Exchange-btn{
+     border-radius: 71px;
+     background-color: #22251B;
+     color:#D1FF4D;
+     border: none;
+}
+
+.product-card {
+
+    border-top: none;
+    border-bottom: none;
+    border-left: 1px solid var(--dark-gray);
+    border-right: 1px solid var(--dark-gray);
+}
+
+.useCase-parent{
+  background-image: url('/Assets/home/Abstract Design.svg');
+  background-repeat: no-repeat;
+  z-index: 0;
+
+}
+
+.img-wrapper{
+  position: relative;
+  width: 44px;    
+  height: 44px;
+  padding: 2px;     
+  background: linear-gradient(180deg, rgba(202, 255, 51, 0.1) -66.22%, rgba(202, 255, 51, 0) 85.46%);
+  border-radius: 50%;
+  z-index: 1;
+}
+.img-wrapper::before {
+  content: "";
+  position: absolute;
+  inset: -12px; 
+  border-radius: 50%;
+  background: linear-gradient(180deg, rgba(202, 255, 51, 0.05) 0%, rgba(202, 255, 51, 0) 100%);
+  z-index: -1;
+}
+.business-card{
+    z-index: 0;
+    overflow: hidden;
+}
+.business-card::before{
+  content: "";
+  position: absolute;
+  inset:0;
+  background: url('/Assets/home/Abstract Design.svg') no-repeat;
+  transform: scaleX(-1);
+  z-index: -1;
+}
+.side-bar   a.active,
+.side-bar a:hover{
+     color:var(--accent-color) !important;
+     background-color: var(--bg-gray10);
+}
+.question-heading{
+    border-bottom:  1px solid var(--dark-gray);
+}
+.start-journey{
+  background-image: url('/Assets/home/Abstract Design.svg');
+  background-repeat: no-repeat;
+  z-index: 0;
+
+}
+.start-journey::before{
+  content: "";
+  position: absolute;
+  inset:0;
+  background: url('/Assets/home/start-journey.png') no-repeat;
+  opacity: 30%;
+  z-index: -1;
+
+}
+.contact{
+    border-bottom: 1px solid var(--dark-gray) ;
+    border-top: 1px solid var(--dark-gray) ;
+
+} 
+.contact:hover{
+  cursor: pointer;
+}
+.btn-social{
+  background-color: #CAFF33;
+  color: #111;
+  border-radius: 50%;
+  width: 40px;
+  height: 40px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 18px;
+}
+.btn-social:hover{
+   color: #111;
+}
+.policy-terms a:hover{
+   color:var(--text-color) !important;
+}
+.terms-service {
+    border-left:1px solid var(--text-color) !important;
+}
+/*--career--*/
+
+.career-text{
+    border-top-left-radius:20px;
+    border-bottom-left-radius: 20px;
+    border-top-right-radius: 0;
+    border-bottom-right-radius: 40px;
+    margin-right: -180px;
+    z-index: 1;
+}
+.hero-wrapper::before{
+  content: "";
+  position: absolute;
+  inset:0;
+  background: url('/Assets/home/Abstract Design.svg') no-repeat;
+  transform: scaleX(-1);
+ 
+}
+.value-card{
+    border-left:1px solid var(--accent-color);
+}
+.benefit-card1{
+    border-top-left-radius:50px;
+    border-bottom-left-radius: 20px;
+    border-top-right-radius: 20px;
+    border-bottom-right-radius: 50px;
+}
+.benefit-card2{
+    border-top-left-radius:20px;
+    border-bottom-left-radius: 50px;
+    border-top-right-radius: 50px;
+    border-bottom-right-radius: 20px;
+}
+.benefit-card::before{
+  content: "";
+  position: absolute;
+  inset:0;
+  background:linear-gradient(267.5deg, #1C1C1C 40.67%, rgba(28, 28, 28, 0) 99.81%),
+    linear-gradient(106.06deg, rgba(202, 255, 51, 0.05) -29.45%, rgba(202, 255, 51, 0) 27.86%),
+    url('/Assets/home/start-journey.png') no-repeat;
+  opacity: 20%;
+  border-top-left-radius:50px;
+  border-bottom-left-radius: 20px;
+  border-top-right-radius: 20px;
+  border-bottom-right-radius: 50px;
+  
+}
+.col-md-6:nth-child(odd) .benefit-card::after {
+    content: "";
+    position: absolute;
+    top: 0%;
+    right:-25px;
+    width: 1px;
+    height: 100%;
+    background-image: repeating-linear-gradient(
+      to bottom,
+      #262626 0px,
+      #262626 10px,
+      transparent 10px,
+      transparent 20px
+    );
+
+}
+
+.benefit-grid::before {
+    content: "";
+    position: absolute;
+    top: 54%;
+    left: 0;
+    width: 100%;
+    height: 1px;
+    background-image: repeating-linear-gradient(
+      to right,
+      #262626 0px,
+      #262626 10px,
+      transparent 10px,
+      transparent 20px
+    );
+    z-index: 0; 
+}
+
+
+/*---About section---*/
+.about-border{
+  border-top-left-radius: 50px;
+  border-top-right-radius: 50px;
+  border-bottom-right-radius: 20px;
+  border-bottom-left-radius: 20px;
+ 
+}
+.about-img-wrapper{
+  background-image: url(/Assets/home/Abstract\ Design.svg);
+  background-repeat: repeat;
+  background-position: center;
+ 
+}
+.about-img-wrapper::before{
+  content: "";
+  position: absolute;
+  inset:0;
+  background:linear-gradient(267.5deg, #1C1C1C 40.67%, rgba(28, 28, 28, 0) 99.81%),
+    linear-gradient(106.06deg, rgba(202, 255, 51, 0.05) -29.45%, rgba(202, 255, 51, 0) 27.86%),
+    url('/Assets/home/start-journey.png') no-repeat;
+  opacity: 40%;
+  border-top-left-radius: 50px;
+  border-top-right-radius: 50px;
+}
+ .mission-card::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  bottom: 0;                
+  left: -25px; 
+  width: 1px;           
+  background: var(--accent-color);
+ 
+}
+.vision-card::after{
+  content: "";
+  position: absolute;
+  top: 0;
+  bottom: 0;                
+  right: -25px; 
+  width: 1px;           
+  background: var(--accent-color);
+  z-index: 2;
+}
+.about-border img{
+    border-bottom-left-radius: 0px !important;
+    border-bottom-right-radius: 0px !important;
+   
+}
+.press-card img{
+  border-bottom-left-radius: 10px !important;
+  border-bottom-right-radius: 10px !important;
+}
+/* ----security-section---- */
+.security-card::after{
+    display: none;
+    z-index: 1;
+}
+
+.security-wrapper::before{
+  content: "";
+  position: absolute;
+  inset:0%;
+  height: 75%; 
+  background:linear-gradient(267.5deg, #1C1C1C 40.67%, rgba(28, 28, 28, 0) 99.81%),
+     linear-gradient(106.06deg, rgba(202, 255, 51, 0.05) -29.45%, rgba(202, 255, 51, 0) 27.86%),
+     url(/Assets/security/background-image.png);
+  opacity: 40%;
+  border-radius: inherit ;    
+}
+.security-wrapper::after {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 75%; 
+  background: var(--bg-gray);
+  border-radius: inherit;
+  z-index:-1;
+}
+.security-wrapper .benefit-card::before{
+    border-radius: 20px;
+}
+
+@media (max-width: 575.98px) { 
+   .welcome-heading{
+     font-size: 28px !important;
+     text-align: center;
+   }
+   .Welcome-text{
+     display: flex;
+     flex-direction: column;
+     align-items: center;
+   }
+    .Welcome-text p{
+      font-size: 13px !important;
+      text-align: center;
+    }
+ 
+   .security-wrapper::before{
+    display: none;
+
+   }
+   .product-flex{
+     flex-wrap: wrap;
+     justify-content: center;
+   }
+   .product-text{
+     text-align: center;
+   }
+   .product-flex p{
+      margin-right: 0px !important;
+   }
+   .useCase-text{
+     text-align: center;
+     margin-bottom: 30px;
+   }
+   .useCase-section .useCase-parent{
+     padding: 20px !important;
+
+   }
+   .useCase-parent .use-card{
+    padding:25px 8px !important;
+   }
+   .Questions .question-card{
+    padding: 30px !important;
+   }
+   .start-journey{
+    flex-wrap: wrap;
+    text-align: center;
+   }
+  footer .social-policy{
+     border-radius: 12px !important;
+     margin-top: 60px !important;
+   
+ }
+  footer .social-icons{
+    margin-top: -40px !important;
+    margin-bottom: 20px !important;
+  }
+
+}
+@media (max-width: 991.98px) {
+    .product-card {
+    border-left: none;
+    border-right: none;
+    border-top: 1px solid var(--dark-gray) !important;
+    border-bottom: 1px solid var(--dark-gray) !important;
+    padding-top: 40px;
+    padding-bottom: 20px;
+   
+  } 
+  .loan-card{
+    padding-top: 40px;
+  }
+  .transcation-card{
+    margin-left: 0px !important;
+  }
+ }
